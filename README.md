@@ -10,7 +10,7 @@ Trợ lý Trang AI là trợ lý ảo điều khiển điện thoại bằng gi�
 
 ## Dữ liệu chỉ nằm trong máy bạn
 
-Khoá AI của bạn, lịch sử trò chuyện, trí nhớ AI (những điều bạn dặn), thói quen app tự học, cài đặt, và tiếng đọc đã lưu để phát lại nhanh. App đã tắt sao lưu lên mây, nên những thứ này không tự rời khỏi máy. Gỡ app hoặc xoá dữ liệu app là xoá hết.
+Khoá AI của bạn, lịch sử trò chuyện, trí nhớ AI (những điều bạn dặn), thói quen app tự học, cài đặt, và tiếng đọc đã lưu để phát lại nhanh. Khoá AI được mã hoá bằng chìa riêng nằm trong phần cứng bảo mật của máy, nên dù ai chép được dữ liệu app ra ngoài cũng không đọc được khoá. App đã tắt sao lưu lên mây, nên những thứ này không tự rời khỏi máy. Gỡ app hoặc xoá dữ liệu app là xoá hết.
 
 ## Dữ liệu gửi đi khi bạn dùng
 
